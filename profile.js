@@ -11,11 +11,11 @@ If you do not have a link yet, leave that section as an empty list: []
 */
 
 const studentProfile = {
-  name: "Your Name",
+  name: "Prarthna Mailvannan",
 
   tagline: "DREAM-High Scholar | Computational Biology Portfolio",
 
-  bio: "Write a short paragraph about yourself here. You might include your scientific interests, what you hope to learn in DREAM-High, and something you are excited to explore in computational biology.",
+  bio: "I’m a student passionate about uncovering the hidden structure of cancer through data, especially how computational methods reveal patterns that biology alone can’t show. Through DREAM‑High, I’m excited to deepen my skills in analyzing real cancer genomics datasets and interpreting pathway‑level behavior with tools like GSVA and dimensionality_reduction. I’m particularly interested in exploring how different cancers converge on shared molecular programs, and how computational biology helps us understand those connections with clarity and precision.",
 
   /*
   Optional photo:
@@ -25,7 +25,7 @@ const studentProfile = {
 
   If you do not want to use a photo, leave this as an empty string.
   */
-  photo: "",
+  photo: "profile.jpg",
 
   contact: "Contact information available upon request.",
 
@@ -39,14 +39,17 @@ const studentProfile = {
   rpubs: [
     {
       title: "Introduction to R",
-      url: "https://rpubs.com/"
+      url: "https://rpubs.com/MP_822/1446603"
     },
     {
-      title: "Finding Patterns with Heatmaps",
-      url: "https://rpubs.com/"
+      title: "Finding Patterns with Heatmaps and R",
+      url: "https://rpubs.com/MP_822/1446605"
+    }, 
+    {
+      title: "Finding Patterns with Heatmaps and Python",
+      url: "https://rpubs.com/MP_822/1446620"
     }
   ],
-
   /*
   Final project:
   This can link to a Google Doc, Google Slides presentation,
@@ -54,7 +57,7 @@ const studentProfile = {
   */
   finalProject: {
     title: "My DREAM-High Final Project",
-    description: "Write one or two sentences describing your final project.",
+    description: "I’m writing a research paper comparing breast and colon cancers to investigate why they converge on similar oncogenic pathways despite arising in different tissues. Using TCGA RNA‑seq data analyzed in both R and Python, I’ll quantify shared pathway activation and regulatory patterns through differential expression, pathway scoring, dimensionality reduction, and network analysis.",
     url: ""
   },
 
@@ -65,7 +68,7 @@ const studentProfile = {
   github: [
     {
       title: "My GitHub Profile",
-      url: "https://github.com/"
+      url: "https://github.com/prarthna-mailvannan"
     }
   ]
 };

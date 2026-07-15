@@ -38,16 +38,20 @@ const studentProfile = {
   */
   rpubs: [
     {
-      title: "Introduction to R",
+      title: "Week 0: Introduction to R",
       url: "https://rpubs.com/MP_822/1446603"
     },
     {
-      title: "Finding Patterns with Heatmaps and R",
+      title: "Week 1: Finding Patterns with Heatmaps and R",
       url: "https://rpubs.com/MP_822/1446605"
     }, 
     {
-      title: "Finding Patterns with Heatmaps and Python",
+      title: "Week 1: Finding Patterns with Heatmaps and Python",
       url: "https://rpubs.com/MP_822/1446620"
+    },
+     {
+      title: "Week 2: TCGA Clinical Data with R",
+      url: "https://rpubs.com/MP_822/1447344"
     }
   ],
   /*

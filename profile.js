@@ -61,7 +61,7 @@ const studentProfile = {
   */
   finalProject: {
     title: "My DREAM-High Final Project",
-    description: "I’m writing a research paper comparing breast and colon cancers to investigate why they converge on similar oncogenic pathways despite arising in different tissues. Using TCGA RNA‑seq data analyzed in both R and Python, I’ll quantify shared pathway activation and regulatory patterns through differential expression, pathway scoring, dimensionality reduction, and network analysis.",
+    description: "I’m analyzing BRCA TCGA data across multiple hallmark cancer pathways including PI3K/AKT, MAPK/ERK, TP53, and TGF beta to understand how disrupted signaling networks shape tumor behavior. My research paper grows out of these analyses and focuses on how interconnected pathway failures define BRCA biology.",
     url: ""
   },
 

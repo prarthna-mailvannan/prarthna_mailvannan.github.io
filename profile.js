@@ -52,6 +52,14 @@ const studentProfile = {
      {
       title: "Week 2: TCGA Clinical Data with R",
       url: "https://rpubs.com/MP_822/1447344"
+    },
+    {
+      title: "Week 3: Heatmaps with TCGA BRCA Gene Expression Data",
+      url: "https://rpubs.com/MP_822/1448594"
+    },
+    {
+      title: "Week 3: Principal Component Analysis with the NCI-60 Cancer Cell Lines",
+      url: "https://rpubs.com/MP_822/1448785"
     }
   ],
   /*

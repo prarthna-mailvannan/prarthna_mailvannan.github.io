@@ -60,6 +60,10 @@ const studentProfile = {
     {
       title: "Week 3: Principal Component Analysis with the NCI-60 Cancer Cell Lines",
       url: "https://rpubs.com/MP_822/1448785"
+    },
+    {
+      title: "Week 4: Breast Cancer Cell Lines, Cell Motility, and Gene Expression",
+      url: "https://rpubs.com/MP_822/1450454"
     }
   ],
   /*

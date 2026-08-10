@@ -77,8 +77,8 @@ const studentProfile = {
   */
   finalProject: {
     title: "My DREAM-High Final Project",
-    description: "I’m analyzing BRCA TCGA data across multiple hallmark cancer pathways including PI3K/AKT, MAPK/ERK, TP53, and TGF beta to understand how disrupted signaling networks shape tumor behavior. My research paper grows out of these analyses and focuses on how interconnected pathway failures define BRCA biology.",
-    url: ""
+    description: "In my research paper, I've mapped how HER2‑driven signaling pressure rewired PI3K/AKT and MAPK pathway behavior and shifted TP53 protein integrity across breast cancer subtypes. By integrating pathway‑level signaling data with subtype‑specific genomic patterns, I built a biology‑first framework that exposes therapeutic vulnerabilities that subtype labels alone fail to capture.",
+    url: "https://drive.google.com/file/d/1fmNlb3uF3pTZs5UiBRXyfDEUSXR3FJ5r/view?usp=sharing"
   },
 
   /*

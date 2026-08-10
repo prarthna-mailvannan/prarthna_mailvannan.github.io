@@ -64,6 +64,10 @@ const studentProfile = {
     {
       title: "Week 4: Breast Cancer Cell Lines, Cell Motility, and Gene Expression",
       url: "https://rpubs.com/MP_822/1450454"
+    },
+    {
+      title: "Week 5: Predictive Modeling for Cancer Prognosis",
+      url: "https://rpubs.com/MP_822/1451570"
     }
   ],
   /*
